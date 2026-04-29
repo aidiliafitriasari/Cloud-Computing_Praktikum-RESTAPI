@@ -1,6 +1,6 @@
 # Cloud Computing Praktikum - REST API
 
-Nama: Aidilia Fitri Asari  
+Nama: Aidilia Fitriasari  
 NIM: 243307062  
 
 ## Deskripsi Proyek
